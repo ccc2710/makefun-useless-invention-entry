@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Solar-powered, never switched on — the useless invention pitch.
+// It charges all day, shines all night — just never turn it on.
 const entryLine =
   "The Solar-Powered Flashlight: charges all day in the sun and shines all night — as long as you never, ever turn it on.";
 
