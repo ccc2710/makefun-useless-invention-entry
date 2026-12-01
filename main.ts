@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One-line pitch for The Useless Invention Pitch Tank: a flashlight that only works when you don't need it.
+// A flashlight that only works when you don't need it — the useless invention pitch.
 const entryLine =
   "The Solar-Powered Flashlight: charges all day in the sun and shines all night — as long as you never, ever turn it on.";
 
@@ -13,4 +13,4 @@ for (const target of targets) {
 }
 
 console.log(entryLine);
-console.log(`Wrote the entry to ${targets.length} places. (${entryLine.length} characters)`);
+console.log(`Entry written to ${targets.length} places, ${entryLine.length} characters of pure uselessness.`);
